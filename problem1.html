@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shopping Cart</title>
+</head>
+<body>
+
+<h3>Shopping Cart Total</h3>
+<button onclick="calculateTotal()">Calculate Total</button>
+<p id="result"></p>
+
+<script>
+function calculateTotal() {
+  let prices = [250, 150, 400, 100, 300];
+  let total = 0;
+
+  for (let i = 0; i < prices.length; i++) {
+    total = total + prices[i];
+  }
+
+  document.getElementById("result").innerText =
+    "Total Cost = " + total;
+}
+</script>
+
+</body>
+</html>
