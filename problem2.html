@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marks Analyzer</title>
+</head>
+<body>
+
+<h3>Highest & Lowest Marks</h3>
+<button onclick="analyzeMarks()">Check</button>
+<p id="output"></p>
+
+<script>
+function analyzeMarks() {
+  let marks = [45, 67, 89, 32, 56, 78, 90, 66, 74, 50];
+  let highest = marks[0];
+  let lowest = marks[0];
+
+  for (let i = 0; i < marks.length; i++) {
+    if (marks[i] > highest) highest = marks[i];
+    if (marks[i] < lowest) lowest = marks[i];
+  }
+
+  document.getElementById("output").innerText =
+    "Highest: " + highest + " | Lowest: " + lowest;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Search</title>
+</head>
+<body>
+
+<h3>Search Product</h3>
+<button onclick="searchProduct()">Check Tablet</button>
+<p id="ans"></p>
+
+<script>
+function searchProduct() {
+  let products = ["Laptop", "Mobile", "Tablet", "Keyboard", "Mouse"];
+  let found = false;
+
+  for (let i = 0; i < products.length; i++) {
+    if (products[i] === "Tablet") {
+      found = true;
+      break;
+    }
+  }
+
+  document.getElementById("ans").innerText =
+    found ? "Tablet is Available" : "Tablet Not Found";
+}
+</script>
+
+</body>
+</html>

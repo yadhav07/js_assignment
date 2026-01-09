@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Average</title>
+</head>
+<body>
+
+<h3>Average Temperature</h3>
+<button onclick="averageTemp()">Calculate</button>
+<p id="temp"></p>
+
+<script>
+function averageTemp() {
+  let temps = [32, 34, 31, 29, 28, 30, 33];
+  let sum = 0;
+
+  for (let i = 0; i < temps.length; i++) {
+    sum += temps[i];
+  }
+
+  let average = sum / temps.length;
+  document.getElementById("temp").innerText =
+    "Average Temperature = " + average;
+}
+</script>
+
+</body>
+</html>

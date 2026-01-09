@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Odd Even</title>
+</head>
+<body>
+
+<h3>Odd & Even Roll Numbers</h3>
+<button onclick="separate()">Separate</button>
+<p id="res"></p>
+
+<script>
+function separate() {
+  let rollNumbers = [101, 102, 103, 104, 105, 106, 107];
+  let odd = [];
+  let even = [];
+
+  for (let i = 0; i < rollNumbers.length; i++) {
+    if (rollNumbers[i] % 2 === 0)
+      even.push(rollNumbers[i]);
+    else
+      odd.push(rollNumbers[i]);
+  }
+
+  document.getElementById("res").innerText =
+    "Odd: " + odd + " | Even: " + even;
+}
+</script>
+
+</body>
+</html>

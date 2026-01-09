@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Unique Visitors</title>
+</head>
+<body>
+
+<h3>Unique Visitors</h3>
+<button onclick="unique()">Show</button>
+<p id="vis"></p>
+
+<script>
+function unique() {
+  let visitors = [101, 102, 103, 101, 104, 102, 105];
+  let uniqueVisitors = [];
+
+  for (let i = 0; i < visitors.length; i++) {
+    if (!uniqueVisitors.includes(visitors[i])) {
+      uniqueVisitors.push(visitors[i]);
+    }
+  }
+
+  document.getElementById("vis").innerText =
+    uniqueVisitors;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stock Change</title>
+</head>
+<body>
+
+<h3>Net Profit / Loss</h3>
+<button onclick="calculate()">Calculate</button>
+<p id="net"></p>
+
+<script>
+function calculate() {
+  let changes = [100, -50, 200, -150, 300, -100];
+  let total = 0;
+
+  for (let i = 0; i < changes.length; i++) {
+    total += changes[i];
+  }
+
+  document.getElementById("net").innerText =
+    "Net Change = " + total;
+}
+</script>
+
+</body>
+</html>

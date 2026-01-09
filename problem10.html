@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Filter Names</title>
+</head>
+<body>
+
+<h3>Names Longer Than 5 Characters</h3>
+<button onclick="filterNames()">Filter</button>
+<p id="names"></p>
+
+<script>
+function filterNames() {
+  let names = ["Amit", "Suresh", "Rohan", "Priyanka", "Anjali", "Ravi"];
+  let result = [];
+
+  for (let i = 0; i < names.length; i++) {
+    if (names[i].length > 5) {
+      result.push(names[i]);
+    }
+  }
+
+  document.getElementById("names").innerText =
+    result;
+}
+</script>
+
+</body>
+</html>
